@@ -1,0 +1,14 @@
+The data files in this repository (data/ and results/) are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+You are free to share and adapt this material for any purpose, including
+commercially, provided you give appropriate credit, provide a link to the
+license, and indicate if changes were made.
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Attribution: Af'idah, D.I., Handayani, S.F., Wikaningtyas, R. and Huspi, S.H.
+(2026). Cascaded MT-LLM chatbot for Tegalan: benchmark and evaluation data.
+
+This licence does NOT cover the Tegalan-Indonesian parallel training corpus,
+which is not part of this repository.

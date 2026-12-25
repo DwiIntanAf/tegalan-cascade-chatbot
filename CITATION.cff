@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this benchmark or evaluation data, please cite the article below."
+title: "Cascaded MT-LLM chatbot for Tegalan: benchmark, evaluation data and code"
+authors:
+  - family-names: "Af'idah"
+    given-names: "Dwi Intan"
+    affiliation: "Universitas Harkat Negeri, Tegal, Indonesia"
+    orcid: "https://orcid.org/0000-0001-7543-9067"
+  - family-names: "Handayani"
+    given-names: "Sharfina Febbi"
+    affiliation: "Universitas Harkat Negeri, Tegal, Indonesia"
+  - family-names: "Wikaningtyas"
+    given-names: "Ratri"
+    affiliation: "Universitas Harkat Negeri, Tegal, Indonesia"
+  - family-names: "Huspi"
+    given-names: "Sharin Hazlin"
+    affiliation: "Universiti Teknologi, Johor, Malaysia"
+license: MIT
+type: software
+preferred-citation:
+  type: article
+  title: "A Cascaded Machine Translation-Large Language Model Architecture for Multilingual Chatbot Interaction in the Under-Resourced Tegalan Language"
+  authors:
+    - family-names: "Af'idah"
+      given-names: "Dwi Intan"
+      orcid: "https://orcid.org/0000-0001-7543-9067"
+    - family-names: "Handayani"
+      given-names: "Sharfina Febbi"
+    - family-names: "Wikaningtyas"
+      given-names: "Ratri"
+    - family-names: "Huspi"
+      given-names: "Sharin Hazlin"
+  journal: "Information Processing & Management"
+  year: 2026
+  notes: "Under review"

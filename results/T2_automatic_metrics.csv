@@ -1,0 +1,14 @@
+NO,Arsitektur (MT + LLM),Input Bahasa,Skenario Pengujian,RAGAS Faithfulness,Faith_CI95,ROUGE-L,ROUGE-L_CI95,ROUGE-L_ind,chrF++,BLEU,chrF++_ind,BLEU_ind,n_faith,n,chrF++_MT_tanya
+1,Cascaded NLLB200-LLaMA3,Tegalan,Zero-shot,0.69,"(0.6, 0.79)",19.45,"(15.3, 23.61)",40.06,23.76,1.83,43.59,15.72,25,25,72.25
+2,Cascaded NLLB200-LLaMA3,Tegalan,Few-shot,0.61,"(0.51, 0.73)",21.0,"(17.6, 24.48)",40.56,23.72,1.7,43.95,16.73,25,25,72.25
+3,Cascaded NLLB200-LLaMA3,Tegalan,LoRA-Adapted,0.88,"(0.8, 0.95)",24.76,"(20.84, 28.61)",45.3,27.01,2.59,46.17,20.03,25,25,72.25
+4,Cascaded NLLB200-LLaMA3,Indonesia,Standard (Base),0.62,"(0.51, 0.73)",42.93,"(37.88, 48.25)",42.93,46.13,14.9,46.13,14.9,25,25,
+5,Cascaded NLLB200-LLaMA3,Indonesia,LoRA-Adapted,0.84,"(0.7, 0.95)",48.04,"(42.82, 53.73)",48.04,47.39,21.36,47.39,21.36,25,25,
+6,Cascaded NLLB200-Gemma2,Tegalan,Zero-shot,0.77,"(0.67, 0.85)",21.19,"(16.91, 25.62)",43.2,24.37,1.85,45.18,17.2,25,25,72.25
+7,Cascaded NLLB200-Gemma2,Tegalan,Few-shot,0.7,"(0.55, 0.83)",24.24,"(20.09, 28.46)",46.87,23.7,1.84,42.82,17.29,25,25,72.25
+8,Cascaded NLLB200-Gemma2,Tegalan,LoRA-Adapted,0.77,"(0.65, 0.88)",23.82,"(19.37, 28.06)",44.46,29.86,3.58,47.98,19.39,25,25,72.25
+9,Cascaded NLLB200-Gemma2,Indonesia,Standard (Base),0.79,"(0.67, 0.89)",44.63,"(39.34, 50.15)",44.63,45.93,19.97,45.93,19.97,25,25,
+10,Cascaded NLLB200-Gemma2,Indonesia,LoRA-Adapted,0.81,"(0.7, 0.92)",45.89,"(40.69, 51.33)",45.89,46.93,18.52,46.93,18.52,25,25,
+11,Cascaded NLLB200-GPT4o,Tegalan,Zero-shot,0.74,"(0.61, 0.86)",22.64,"(18.52, 27.0)",43.85,27.72,2.27,48.07,17.39,25,25,72.25
+12,Cascaded NLLB200-GPT4o,Tegalan,Few-shot,0.75,"(0.64, 0.84)",20.68,"(16.32, 25.26)",45.56,26.68,1.94,50.79,17.68,25,25,72.25
+14,Cascaded NLLB200-GPT4o,Indonesia,Standard (Base),0.71,"(0.59, 0.82)",45.14,"(40.14, 50.36)",45.14,50.0,19.54,50.0,19.54,25,25,

@@ -1,0 +1,10 @@
+rahasia.env
+*.env
+!*.env.contoh
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+desktop.ini
+*.tar.gz
+*.bin
+*.safetensors
